@@ -105,3 +105,7 @@ ansible-playbook -i inventory.ini site.yml
 
 ---
 
+
+\
+![image](https://github.com/user-attachments/assets/256730f4-bf0a-4fb2-86ff-9a2746232116)
+
